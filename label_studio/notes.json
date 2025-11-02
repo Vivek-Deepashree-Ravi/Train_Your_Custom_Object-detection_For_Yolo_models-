@@ -1,0 +1,21 @@
+{
+  "categories": [
+    {
+      "id": 0,
+      "name": "cookies"
+    },
+    {
+      "id": 1,
+      "name": "dryfruits"
+    },
+    {
+      "id": 2,
+      "name": "water"
+    }
+  ],
+  "info": {
+    "year": 2025,
+    "version": "1.0",
+    "contributor": "Label Studio"
+  }
+}

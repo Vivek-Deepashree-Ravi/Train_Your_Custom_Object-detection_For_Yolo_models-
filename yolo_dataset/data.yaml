@@ -1,0 +1,7 @@
+
+path: /home/vivek/yolo_train/yolo_dataset
+train: images/train
+val: images/val
+
+nc: 3  # change to number of your classes
+names: ['cookies', 'dryfruits', 'water']  # replace with your actual class names
